@@ -1,0 +1,6 @@
+{
+  "name": "Clarity Studio",
+  "description": "AI photo enhancer that sharpens details, restores faces naturally, and upscales photos up to 12K HD with an interactive before/after comparison slider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

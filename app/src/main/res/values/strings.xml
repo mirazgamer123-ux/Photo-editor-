@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Clarity Studio</string>
+    <string name="studio_tagline">12K Ultra-HD AI Photo Enhancement</string>
+    <string name="no_watermark_badge">NO WATERMARK</string>
+    <string name="upload_photo_cta">Upload Photo</string>
+    <string name="gallery_source">Gallery</string>
+    <string name="camera_source">Camera</string>
+    <string name="demo_source">Try Demo Photo</string>
+    <string name="choose_source_title">Select Photo Source</string>
+    <string name="choose_source_subtitle">Import any photo or capture a fresh shot. Your original identity and colors stay intact.</string>
+    <string name="gallery_subtitle">Pick from your photo library (no storage permission needed)</string>
+    <string name="camera_subtitle">Take a new portrait or scene with your camera</string>
+    <string name="demo_subtitle">Test 12K enhancement instantly with a sample portrait</string>
+    <string name="enhance_button">Enhance</string>
+    <string name="enhance_with_tier">Enhance to %1$s</string>
+    <string name="save_tier_button">Save %1$s</string>
+    <string name="share_button">Share</string>
+    <string name="new_photo_button">New Photo</string>
+    <string name="change_photo_button">Change Photo</string>
+    <string name="re_enhance_button">Adjust &amp; Re-enhance</string>
+    <string name="before_label">BEFORE</string>
+    <string name="after_label">AFTER</string>
+    <string name="output_resolution_label">Output Resolution</string>
+    <string name="enhancement_options_label">AI Restoration Engine</string>
+    <string name="option_face_restore">Natural Face Restore</string>
+    <string name="option_sharpen">Sharpen Blurry Details</string>
+    <string name="option_denoise">Reduce Noise &amp; Artifacts</string>
+    <string name="option_lighting">Lighting, Color &amp; Contrast</string>
+    <string name="processing_title">Enhancing Photo</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="retry_button">Try Again</string>
+    <string name="camera_permission_denied">Camera permission is needed to take a photo. You can grant it in Settings or pick from Gallery.</string>
+    <string name="save_success_message">Saved %1$s (%2$dx%3$d) to Gallery • No Watermark</string>
+    <string name="zoom_toggle_desc">Toggle 2x detail zoom</string>
+    <string name="slider_handle_desc">Drag left or right to compare before and after</string>
+    <string name="hero_banner_desc">Editorial portrait showcase demonstrating ultra-sharp detail and warm natural tones</string>
+</resources>
